@@ -1,2 +1,5 @@
 .DS_Store
 user-report.csv
+stale-accounts-report.csv
+local-admin-audit.csv
+GpoBackups/
