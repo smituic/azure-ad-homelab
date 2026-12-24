@@ -29,7 +29,7 @@ I created `win11-intune` with the Azure CLI:
 - Windows 11 Enterprise 24H2 (`win11-24h2-ent`)
 - Size `Standard_B2as_v2`, Belgium Central, Standard HDD disk to keep idle cost down
 
-The VM landed in the same VNet as the Active Directory lab, and that VNet's DNS points at DC01 (Lab 1). With DC01 powered off, the VM could not resolve Microsoft's login endpoints. I overrode DNS on this VM's network interface only, so the two labs stay independent:
+The VM landed in the same VNet as the Active Directory lab, and that VNet's DNS points at DC-01 (Lab 1). With DC-01 powered off, the VM could not resolve Microsoft's login endpoints. I overrode DNS on this VM's network interface only, so the two labs stay independent:
 
 ```
 az network nic update -g rg-homelab -n win11-intuneVMNic --dns-servers 8.8.8.8
