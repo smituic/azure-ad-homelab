@@ -1,7 +1,7 @@
-# Domain Controller Setup (DC01)
+# Domain Controller Setup (DC-01)
 
 ## Summary
-DC01 is a Windows Server 2022 VM promoted to a domain controller,
+DC-01 is a Windows Server 2022 VM promoted to a domain controller,
 hosting the `homelab.local` Active Directory forest and its DNS zone.
 
 ## Steps taken

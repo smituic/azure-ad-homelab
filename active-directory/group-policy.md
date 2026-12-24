@@ -5,7 +5,7 @@ Created a GPO restricting Control Panel/Settings access, linked to the
 Finance OU only, to demonstrate OU-scoped policy enforcement.
 
 ## Steps taken
-1. Group Policy Management (on DC01) → right-click Finance OU →
+1. Group Policy Management (on DC-01) → right-click Finance OU →
    "Create a GPO in this domain, and Link it here..."
 2. Named: `Finance - Restrict Control Panel`
 3. Edited the GPO: User Configuration → Policies → Administrative

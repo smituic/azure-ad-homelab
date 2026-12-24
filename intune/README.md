@@ -32,7 +32,7 @@ A Windows 11 VM joined to Microsoft Entra ID and managed by Intune. Lab 1 (`acti
 
 |                    | Lab 1: Active Directory          | Lab 2: Intune                       |
 | ------------------ | -------------------------------- | ----------------------------------- |
-| Directory          | On-prem domain controller (DC01) | Entra ID (cloud)                    |
+| Directory          | On-prem domain controller (DC-01) | Entra ID (cloud)                    |
 | Policy tool        | Group Policy                     | Intune                              |
 | Targeting          | OUs                              | Groups (user or device)             |
 | Device needs       | Network path to the DC           | Internet access                     |

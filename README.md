@@ -22,7 +22,7 @@ diagnosis process like real support tickets.
 **Lab 1**
 
 - Azure VNet (Belgium Central)
-- DC01 — Windows Server 2022, Active Directory Domain Services + DNS
+- DC-01 — Windows Server 2022, Active Directory Domain Services + DNS
 - CLIENT01 — Windows 11, domain-joined workstation
 - Domain: `homelab.local`
 

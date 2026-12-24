@@ -2,10 +2,10 @@
 
 ## Summary
 CLIENT01 (Windows 11 Enterprise) was joined to the `homelab.local`
-domain, authenticating against DC01 as the domain controller.
+domain, authenticating against DC-01 as the domain controller.
 
 ## Steps taken
-1. Deployed CLIENT01 into the same VNet/subnet as DC01
+1. Deployed CLIENT01 into the same VNet/subnet as DC-01
    (vnet-belgiumcentral-1 / snet-belgiumcentral-1), required so the
    client can reach the DC directly on the private network.
 2. Attempted domain-join via System Properties → Computer Name →
@@ -25,7 +25,7 @@ domain, authenticating against DC01 as the domain controller.
 - `whoami` on CLIENT01 returns `homelab\labadmin`, confirming
   authentication against the domain rather than a local account.
 - CLIENT01 appears as a computer object in Active Directory Users and
-  Computers, under the default Computers container on DC01.
+  Computers, under the default Computers container on DC-01.
 
 ## Note on account usage
 `labadmin` (a Domain Admin account) was used for this login for
