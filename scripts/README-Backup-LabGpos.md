@@ -54,7 +54,7 @@ Restore-GPO -Name "Default Domain Policy" -Path "<BackupRoot>\<timestamp>\Backup
 
 Restoring brings back the settings of the backed-up GPO. It does not restore which OUs the GPO is linked to.
 
-<!-- TODO: add your screenshots -->
+## Sample run
 
 ![WhatIf run](screenshots/backup-gpos-1-whatif.png)
 ![Real run](screenshots/backup-gpos-2-run.png)
