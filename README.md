@@ -40,14 +40,15 @@ See [`intune/README.md`](intune/README.md) for details.
 - `architecture/` — network design
 - `active-directory/` — DC setup, domain join, users/groups/OUs, Group Policy
 - `troubleshooting/` — Lab 1 incident tickets (RDP authorization, DNS not pointing to the DC)
+- `scripts/` — PowerShell toolkit: bulk user creation from CSV, stale-account report, GPO backup, local admin audit (all support -WhatIf where they change anything; tested on Windows Server 2022 / PowerShell 5.1)
 - `intune/` — Lab 2: enrollment walkthrough, screenshots, and two incident tickets
 
 ## Status
 
-**Lab 1:** Domain controller, domain join, OUs, users and groups, and
-three GPOs are built and verified. Two incident tickets are documented
-(RDP authorization, DNS not pointing to the DC). Planned: domain login
-failure and service failure tickets, and PowerShell automation.
+**Lab 1:** Domain controller, domain join, OUs, users and groups, three
+GPOs, and four PowerShell tools are built and verified. Two incident
+tickets are documented (RDP authorization, DNS not pointing to the DC).
+Planned: domain login failure and service failure tickets.
 
 **Lab 2:** Complete. Device enrolled, compliance and configuration
 policies and a required app deployed, and two incident tickets
